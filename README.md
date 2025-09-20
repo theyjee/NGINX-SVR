@@ -285,3 +285,4 @@ For issues or questions:
 ---
 
 **Note**: Remember to replace the IP address `35.183.32.162` and DNS name `ec2-35-183-32-162.ca-central-1.compute.amazonaws.com` with your actual server's IP address and domain name.
+# NGINX-Proxy
